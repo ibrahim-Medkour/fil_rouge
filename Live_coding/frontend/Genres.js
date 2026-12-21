@@ -81,7 +81,7 @@ genreForm.addEventListener("submit", function (event) {
 
 
     const data = {
-        nome: nomInput.value,
+        nom: nomInput.value,
         description: descriptionInput.value
     };
 

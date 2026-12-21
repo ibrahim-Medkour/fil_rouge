@@ -1,39 +1,35 @@
-
 <?php
 
-require_once __DIR__ . '/BaseService.php';
-require_once __DIR__ . '/../DAO/GenreDAO.php';
-require_once __DIR__ . "/../Classes/Genre.php";
+
+require_once __DIR__."/BaseService.php";
+require_once __DIR__."/../DAO/GenreDAO.php";
+require_once __DIR__."/../Classes/Genre.php";
 
 
 
 class GenreService extends BaseService
 {
     private GenreDAO $genreDAO;
-
     public function __construct()
     {
-        $this->genreDAO = new GenreDAO();
+        $this->genreDAO=new GenreDAO();
     }
 
-    public function getAll(): array
-    {
+    public function getAll():array{
         return $this->genreDAO->getAll();
     }
 
-    public function add(array $data): void
-{
-    $nom = trim($data['nome'] ?? '');
-    $description = trim($data['description'] ?? '');
+    public function add(array $data):void{
+        $nom=trim($data['nom']??'');
+        $description=trim($data['description']??'');
 
-    if ($nom === '' ||$description==='' ) {
-        throw new InvalidArgumentException(
-            "Le deux champs est obligatoire"
-        );
+        if($nom===""|| $description===""){
+            throw new InvalidArgumentException("les deux champs obligatoire");
+        };
+
+        $genre=new Genre($nom ,$description);
+        $this->genreDAO->add($genre);
+
     }
-
-    $genre = new Genre($nom, $description);
-
-    $this->genreDAO->add($genre);
 }
-}
+
