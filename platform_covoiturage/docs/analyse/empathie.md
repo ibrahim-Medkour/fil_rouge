@@ -1,0 +1,3 @@
+# Carte d'empathie — covoiturage
+
+Hypothèses à vérifier, non issues d'entretiens : le passager voit des offres dispersées, entend des conseils de proches, pense au coût et à la fiabilité et compare avant de demander une place. Ses douleurs sont l'incertitude, les annulations et le manque de détails ; ses gains attendus sont économie, clarté et confiance. Le conducteur cherche à partager les frais sans détour ni complication. À valider : critères de confiance, conditions d'annulation et tolérance aux changements d'horaire.

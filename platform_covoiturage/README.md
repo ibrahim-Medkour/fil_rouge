@@ -4,17 +4,21 @@
 
 La **Plateforme de Covoiturage au Maroc** est une application web permettant de mettre en relation des passagers souhaitant effectuer un déplacement et des conducteurs disposant de places libres dans leurs véhicules.
 
-Contrairement aux plateformes de covoiturage classiques, les demandes de trajet sont créées par les passagers. Les conducteurs peuvent consulter ces demandes et décider de les accepter ou de les refuser.
+Les déplacements entre les villes marocaines peuvent présenter certaines difficultés, notamment les horaires fixes des transports traditionnels, les temps d'attente, les déplacements vers les gares routières et le coût du transport.
+
+La plateforme propose une alternative flexible permettant aux passagers d'organiser leurs déplacements directement depuis leur téléphone, selon leurs besoins et leurs disponibilités.
+
+Contrairement au fonctionnement classique du covoiturage, les demandes de trajet sont créées par les passagers. Les conducteurs peuvent consulter ces demandes et décider de les accepter ou de les refuser.
 
 Une fois la demande acceptée par un conducteur, le trajet devient confirmé et accessible aux autres passagers, qui peuvent rechercher et réserver les places disponibles.
 
-La plateforme couvre les différentes villes du Maroc et vise à faciliter les déplacements, à réduire les frais de transport et à encourager la mobilité collaborative.
+La plateforme couvre les différentes villes du Maroc et vise à faciliter les déplacements, à réduire les frais de transport, à limiter les temps d'attente et à encourager la mobilité collaborative.
 
 ## 2. Objectifs du projet
 
 ### Objectif principal
 
-Développer une plateforme web de covoiturage permettant de faciliter les déplacements au Maroc grâce à la mise en relation des passagers et des conducteurs.
+Développer une plateforme web de covoiturage permettant de faciliter les déplacements au Maroc grâce à la mise en relation des passagers et des conducteurs, en proposant une solution de transport flexible, économique et accessible depuis un téléphone.
 
 ### Objectifs spécifiques
 
@@ -24,6 +28,9 @@ Développer une plateforme web de covoiturage permettant de faciliter les dépla
 - Permettre la réservation des places disponibles.
 - Assurer une gestion efficace des trajets et des réservations.
 - Réduire les frais de déplacement grâce au partage des coûts.
+- Réduire les contraintes liées aux horaires fixes et aux temps d'attente.
+- Offrir davantage de flexibilité dans le choix des horaires et des lieux de départ.
+- Permettre aux utilisateurs d'organiser leurs déplacements directement depuis leur téléphone.
 - Proposer une interface simple, intuitive et responsive.
 - Centraliser la gestion de la plateforme dans un espace d'administration.
 
@@ -112,11 +119,10 @@ Développer une plateforme web de covoiturage permettant de faciliter les dépla
 | Gestion des dépendances PHP | Composer |
 | Gestion des dépendances Frontend | NPM |
 | Gestion de versions | Git et GitHub |
-| Méthodologie | Agile Scrum |
 
 ## 7. Architecture de l'application
 
-L'application adopte une architecture **MVC + Service** afin de séparer les responsabilités, de faciliter la maintenance du code et de garantir sa testabilité.
+L'application adopte une architecture **MVC + Service** afin de séparer les responsabilités, de faciliter la maintenance du code et de favoriser sa testabilité.
 
 - **Routes :** reçoivent les requêtes HTTP et les dirigent vers les contrôleurs appropriés.
 - **Controllers :** traitent les requêtes et coordonnent les échanges avec les services et les vues.

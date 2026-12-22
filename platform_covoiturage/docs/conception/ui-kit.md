@@ -1,0 +1,3 @@
+# UI kit — covoiturage
+
+Palette proposée : bleu nuit #102b3f pour le texte, vert profond #006d67 pour les actions, fond #f3f8f6, blanc pour les cartes et accent #df8e35 réservé aux détails. Typographie : système sans-serif, corps 16 px, titres hiérarchisés. Espacement : échelle 8, 16, 24 et 32 px ; cartes arrondies à 16 px. Composants : navigation, bouton principal et secondaire, champs avec labels, carte trajet et message d'état. Prévoir focus visible, contraste, cibles tactiles et disposition en une colonne sur mobile. Les couleurs ne suffisent pas seules à transmettre un état.
