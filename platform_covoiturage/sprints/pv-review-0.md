@@ -1,15 +1,48 @@
-# PV de Sprint Review 0 — covoiturage
+# Procès-Verbal de Sprint Review 0 : Plateforme de Covoiturage au Maroc
 
-Statut : préparation de revue. Date, participants et validation à renseigner lors de la réunion ; aucune décision collective n'est présumée.
+## 1. Fiche d'Identification de la Séance
 
-Objectif : présenter le cadrage, la conception et le socle technique du projet fil rouge, puis recueillir les retours pour préparer le sprint suivant.
+- **Sprint évalué :** Sprint 0 — Cadrage, Analyse, Conception et Initialisation technique.
+- **Date :** À compléter lors de la revue.
+- **Participants :** Product Owner, Scrum Master et Développeur.
+- **Sprint Goal :** Définir la vision du produit, préparer le Product Backlog, concevoir la maquette responsive et initialiser l'environnement Laravel/MySQL.
 
-Éléments à présenter : cadrage et stack dans docs/cadrage/, vision dans docs/produit/, backlog dans scrum/, empathie et personas dans docs/analyse/, parcours, UI kit et maquette responsive dans docs/conception/. La maquette est une démonstration statique, non une application fonctionnelle.
+## 2. Démonstration & Tests d'Utilisabilité de la Maquette
 
-Socle Laravel dans src/ : route /hello, contrôleur, vue et test associé. Deux schémas MySQL distincts ont été créés : covoiturage_sprint0 et covoiturage_sprint0_test.
+La démonstration porte sur la [maquette d'accueil](../docs/conception/maquettes/index.html).
 
-Vérifications et limites : après génération de la clé d'application, php artisan test a donné 3 tests réussis et 4 assertions. Les identifiants MySQL doivent être complétés localement ; la connexion Laravel aux deux bases et les migrations restent à vérifier. Les personas et le parcours sont des hypothèses à confronter aux utilisateurs.
+Scénarios à vérifier :
 
-Retours et décisions : à recueillir en revue, avec les éléments acceptés ou à modifier, priorités, responsables et échéances. Aucun retour ni acceptation n'est encore enregistré.
+- Navigation et compréhension de la proposition de valeur.
+- Recherche de trajets par départ, destination et date.
+- Consultation des cartes de trajets.
+- Consultation des détails d'un trajet.
+- Affichage responsive sur mobile, tablette et ordinateur.
+- Cohérence graphique avec le UI Kit.
 
-Suite proposée : valider les besoins avec conducteurs et passagers, préciser les critères d'acceptation, tester la maquette au clavier et sur mobile, puis vérifier les accès aux bases et les migrations.
+**Résultat :** Validation de la maquette à effectuer.
+
+## 3. Audit de Conformité à la Definition of Done (DoD)
+
+- **Qualité documentaire :** Documents de cadrage, d'analyse et de conception rédigés.
+- **Product Backlog :** User Stories organisées par Epic et priorisées selon MoSCoW.
+- **Maquette & UI Kit :** Design System défini ; validation de la maquette à effectuer.
+- **Socle technique :** Installation Laravel et configuration MySQL à réaliser.
+- **Hello World :** Route, contrôleur et vue à réaliser.
+- **Tests PHPUnit :** Exécution et validation à effectuer.
+
+## 4. Bilan du Périmètre Sprint 0
+
+- **README, Cadrage & Stack technique :** Rédigés.
+- **Vision Produit :** Rédigée.
+- **Product Backlog :** Rédigé avec 7 Epics et 47 User Stories.
+- **Empathie & Personas :** Rédigés.
+- **User Flow & UI Kit :** Rédigés.
+- **Maquette HTML responsive :** Prototype préparé, validation en attente.
+- **Laravel, MySQL & PHPUnit :** En attente de réalisation.
+
+## 5. Décision Collégiale
+
+- **Arbitrage :** En attente de validation finale.
+- **Actions restantes :** Initialiser Laravel, configurer MySQL, réaliser le Hello World et valider les tests.
+- **Autorisation :** Le lancement du Sprint 1 sera confirmé après satisfaction des critères de la Definition of Done.
