@@ -25,9 +25,10 @@ style: |
 <!-- _class: title-slide -->
 <!-- _paginate: false -->
 
+![h:85](ofppt.png) ![h:85](solicode.png)
+
 # Plateforme de covoiturage au Maroc
 
-![h:85](ofppt.png) ![h:85](solicode.png)
 
 **Présentation du Sprint 0**
 
